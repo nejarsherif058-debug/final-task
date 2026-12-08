@@ -1,0 +1,66 @@
+body{
+    font-family: Tahoma, Arial;
+    background:#eef3f7;
+    color:#333;
+    max-width:850px;
+    margin:20px auto;
+    padding:20px 30px;
+    line-height:1.8;
+}
+
+h1{ color:#1f4e79; text-align:center; font-size:36px; }
+h2 {color:#1f4e79;font-size:25px;}
+h3{color:#2e75b6; font-size:20px}
+
+/* اول h2 تحت العنوان */
+h1 + h2{
+    text-align:center;
+    color:#c55a11;
+    font-size:21px;
+}
+
+p{font-size:17px;}
+
+hr{border:1px solid #1f4e79; margin:25px 0}
+
+strong {color:#c55a11}
+
+button{
+    background:#1f4e79;
+    color:#fff;
+    border:0;
+    padding:8px 18px;
+    margin:4px;
+    border-radius:5px;
+    font-size:15px;
+    cursor:pointer;
+}
+button:hover{background:#2e75b6;}
+
+#welcomeMsg{color:green;font-weight:bold;font-size:19px}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+th{background:#1f4e79;color:white;padding:8px}
+td{padding:8px;text-align:center}
+tr:nth-child(even){background:#dde8f2}
+
+img{
+    display:block;
+    margin:15px auto;
+    max-width:100%;
+    border-radius:10px;
+    box-shadow:0 0 8px #999;
+}
+
+a{color:#c55a11}
+li{margin:6px 0}
+
+/* موبايل */
+@media (max-width:600px){
+    body{padding:10px}
+    h1{font-size:27px}
+}
